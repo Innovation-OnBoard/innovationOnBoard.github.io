@@ -1,6 +1,6 @@
 ---
 layout: post
-weight: 4
+weight: 5
 name: Artem Kushnirenko
 title: VP - Partnership & Outreach
 status: executive
