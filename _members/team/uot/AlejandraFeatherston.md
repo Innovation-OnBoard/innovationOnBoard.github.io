@@ -1,8 +1,8 @@
 ---
 layout: post
-weight: 5
+weight: 2
 name: Alejandra Featherston
-title: VP - Events & Programming
+title: Co-President
 status: executive
 img: /assets/images/members/uot/alex.jpg
 campus: uot
