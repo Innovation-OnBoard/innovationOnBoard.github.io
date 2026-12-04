@@ -1,6 +1,6 @@
 ---
 layout: post
-weight: 2
+weight: 3
 name: Karida Liu
 title: VP - Marketing
 status: executive
