@@ -40,9 +40,9 @@ weight: 2
           <div class="row">
             <div class="12u 12u$(small)">
               <div class="box">
-                <h1>Team Application</h1>
+                <h1>2027 Pitch Competition Application</h1>
                 <p>
-                The 2027 Innovation OnBoard U of T Pitch Competition is coming in February 2027!
+                The 2027 Innovation OnBoard U of T Pitch Competition will be held in February 2027!
                 <br />
                 <a href="https://docs.google.com/forms/d/e/1FAIpQLSeU_2h8SBYLZUg6bBppaHgt92PlE0wk0WcWVcnYH61tgPg3Yg/viewform" target="_blank" rel="noopener noreferrer" style="font-size: 28px !important; font-weight: bold;">Applications are now open.</a>
                 <br /><br />
